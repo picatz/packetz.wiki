@@ -1,5 +1,5 @@
 ## What is this?
-[`Packetz`](https://github.com/picatz/packetz) is a [network packet](https://en.wikipedia.org/wiki/Network_packethttps://en.wikipedia.org/wiki/Network_packet) capturing library for [Crystal](https://crystal-lang.org/) built with the [`LibPcap`](https://github.com/the-tcpdump-group/libpcap) API under the hood.
+[`Packetz`](https://github.com/picatz/packetz) is a [network packet](https://en.wikipedia.org/wiki/Network_packethttps://en.wikipedia.org/wiki/Network_packet) capturing library for [Crystal](https://crystal-lang.org/) built with [`LibPcap`](https://github.com/the-tcpdump-group/libpcap).
 
 ## Why LibPcap?
 `LibPcap` is used by industry-standard tools like [`Wireshark`](https://www.wireshark.org/), [`tcpdump`](https://github.com/the-tcpdump-group/tcpdump), and _plenty_ more. Interfacing with this library felt natural and was genuinely trivial with the power of the [Crystal](https://crystal-lang.org/) language.
